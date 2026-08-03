@@ -159,14 +159,4 @@ cd project-name
     ```
 
 ## Contributors
-
-- **Kavya Rambhia** - [GitHub Profile](https://github.com/kavya-r30)
-- **Dhruv Panchal** - [GitHub Profile](https://github.com/dhruvp18)
-- **Viraj Vora** - [GitHub Profile](https://github.com/viraj200524)
-- **Chaitra Samant** - [GitHub Profile](https://github.com/chaitra-samant)
 - **Shraddha Bhadane** - [GitHub Profile](https://github.com/shraddhabhadane12)
-
-## Screenshots
-
-![Screenshot 1](path/to/screenshot1.png)
-![Screenshot 2](path/to/screenshot2.png)
