@@ -159,4 +159,14 @@ cd project-name
     ```
 
 ## Contributors
-- **Shraddha Bhadane** - [GitHub Profile](https://github.com/shraddhabhadane12)
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/shraddhabhadane12">
+        <img src="https://github.com/shraddhabhadane12.png" width="80px" style="border-radius:50%"/><br/>
+        <sub><b>Shraddha Bhadane</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
